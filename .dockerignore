@@ -1,0 +1,5 @@
+.git
+includes/config.php
+cache/*.json
+README.md
+docs

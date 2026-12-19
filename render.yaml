@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: cinescope
+    runtime: docker
+    plan: free
+    healthCheckPath: /api/index.php?r=health
+    envVars:
+      - key: DB_HOST
+        sync: false
+      - key: DB_PORT
+        value: "3306"
+      - key: DB_NAME
+        sync: false
+      - key: DB_USER
+        sync: false
+      - key: DB_PASS
+        sync: false
+      - key: DB_SSL
+        value: "true"
+      - key: TMDB_API_KEY
+        sync: false
+      - key: ADMIN_EMAIL
+        sync: false
